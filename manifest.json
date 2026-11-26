@@ -1,0 +1,1017 @@
+[
+ {
+  "name": "chuvoso",
+  "label": "Chuvoso",
+  "category": "clima"
+ },
+ {
+  "name": "ensolarado",
+  "label": "Ensolarado",
+  "category": "clima"
+ },
+ {
+  "name": "furacao",
+  "label": "Furacão",
+  "category": "clima"
+ },
+ {
+  "name": "geada",
+  "label": "Geada",
+  "category": "clima"
+ },
+ {
+  "name": "neve",
+  "label": "Neve",
+  "category": "clima"
+ },
+ {
+  "name": "nublado",
+  "label": "Nublado",
+  "category": "clima"
+ },
+ {
+  "name": "nuvens-com-sol",
+  "label": "Nuvens COM Sol",
+  "category": "clima"
+ },
+ {
+  "name": "tempestade",
+  "label": "Tempestade",
+  "category": "clima"
+ },
+ {
+  "name": "ventania",
+  "label": "Ventania",
+  "category": "clima"
+ },
+ {
+  "name": "1",
+  "label": "1",
+  "category": "roteiro"
+ },
+ {
+  "name": "academia",
+  "label": "Academia",
+  "category": "roteiro"
+ },
+ {
+  "name": "acampamento",
+  "label": "Acampamento",
+  "category": "roteiro"
+ },
+ {
+  "name": "aeroporto",
+  "label": "Aeroporto",
+  "category": "roteiro"
+ },
+ {
+  "name": "antiquario",
+  "label": "Antiquario",
+  "category": "roteiro"
+ },
+ {
+  "name": "apartamento",
+  "label": "Apartamento",
+  "category": "roteiro"
+ },
+ {
+  "name": "aquario",
+  "label": "Aquário",
+  "category": "roteiro"
+ },
+ {
+  "name": "arco",
+  "label": "Arco",
+  "category": "roteiro"
+ },
+ {
+  "name": "aviao-desembarque-2",
+  "label": "Avião Desembarque 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "aviao-embarque-2",
+  "label": "Avião Embarque 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "aviao",
+  "label": "Avião",
+  "category": "roteiro"
+ },
+ {
+  "name": "balao",
+  "label": "Balão",
+  "category": "roteiro"
+ },
+ {
+  "name": "banco",
+  "label": "Banco",
+  "category": "roteiro"
+ },
+ {
+  "name": "banheiro",
+  "label": "Banheiro",
+  "category": "roteiro"
+ },
+ {
+  "name": "bar-drink",
+  "label": "Bar Drink",
+  "category": "roteiro"
+ },
+ {
+  "name": "barco-2",
+  "label": "Barco 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "barco",
+  "label": "Barco",
+  "category": "roteiro"
+ },
+ {
+  "name": "baseball",
+  "label": "Baseball",
+  "category": "roteiro"
+ },
+ {
+  "name": "basquete",
+  "label": "Basquete",
+  "category": "roteiro"
+ },
+ {
+  "name": "beisebal",
+  "label": "Beisebal",
+  "category": "roteiro"
+ },
+ {
+  "name": "biblioteca",
+  "label": "Biblioteca",
+  "category": "roteiro"
+ },
+ {
+  "name": "bike",
+  "label": "Bike",
+  "category": "roteiro"
+ },
+ {
+  "name": "boliche",
+  "label": "Boliche",
+  "category": "roteiro"
+ },
+ {
+  "name": "borboletario",
+  "label": "Borboletario",
+  "category": "roteiro"
+ },
+ {
+  "name": "boulangerie",
+  "label": "Boulangerie",
+  "category": "roteiro"
+ },
+ {
+  "name": "cabana",
+  "label": "Cabana",
+  "category": "roteiro"
+ },
+ {
+  "name": "cafeteria",
+  "label": "Cafeteria",
+  "category": "roteiro"
+ },
+ {
+  "name": "cafe",
+  "label": "Café",
+  "category": "roteiro"
+ },
+ {
+  "name": "caique",
+  "label": "Caique",
+  "category": "roteiro"
+ },
+ {
+  "name": "car-2",
+  "label": "Car 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "car-3",
+  "label": "Car 3",
+  "category": "roteiro"
+ },
+ {
+  "name": "car",
+  "label": "Car",
+  "category": "roteiro"
+ },
+ {
+  "name": "carro-de-golfe",
+  "label": "Carro de Golfe",
+  "category": "roteiro"
+ },
+ {
+  "name": "casa-2",
+  "label": "Casa 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "casa-rural",
+  "label": "Casa Rural",
+  "category": "roteiro"
+ },
+ {
+  "name": "casa-sobrado",
+  "label": "Casa Sobrado",
+  "category": "roteiro"
+ },
+ {
+  "name": "casa-urbana",
+  "label": "Casa Urbana",
+  "category": "roteiro"
+ },
+ {
+  "name": "casa-de-cha",
+  "label": "Casa de Chá",
+  "category": "roteiro"
+ },
+ {
+  "name": "casa",
+  "label": "Casa",
+  "category": "roteiro"
+ },
+ {
+  "name": "casal",
+  "label": "Casal",
+  "category": "roteiro"
+ },
+ {
+  "name": "casals",
+  "label": "CasalS",
+  "category": "roteiro"
+ },
+ {
+  "name": "castelo",
+  "label": "Castelo",
+  "category": "roteiro"
+ },
+ {
+  "name": "caverna",
+  "label": "Caverna",
+  "category": "roteiro"
+ },
+ {
+  "name": "check-in",
+  "label": "Check-In",
+  "category": "roteiro"
+ },
+ {
+  "name": "check-out",
+  "label": "Check-Out",
+  "category": "roteiro"
+ },
+ {
+  "name": "chocolateria",
+  "label": "Chocolateria",
+  "category": "roteiro"
+ },
+ {
+  "name": "cidade-media",
+  "label": "Cidade Média",
+  "category": "roteiro"
+ },
+ {
+  "name": "cidade",
+  "label": "Cidade",
+  "category": "roteiro"
+ },
+ {
+  "name": "cinema",
+  "label": "Cinema",
+  "category": "roteiro"
+ },
+ {
+  "name": "circo-2",
+  "label": "Circo 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "circo",
+  "label": "Circo",
+  "category": "roteiro"
+ },
+ {
+  "name": "coliseu",
+  "label": "Coliseu",
+  "category": "roteiro"
+ },
+ {
+  "name": "comida-oriental",
+  "label": "Comida Oriental",
+  "category": "roteiro"
+ },
+ {
+  "name": "compras",
+  "label": "Compras",
+  "category": "roteiro"
+ },
+ {
+  "name": "crepe",
+  "label": "Crepe",
+  "category": "roteiro"
+ },
+ {
+  "name": "cambio",
+  "label": "Câmbio",
+  "category": "roteiro"
+ },
+ {
+  "name": "deserto",
+  "label": "Deserto",
+  "category": "roteiro"
+ },
+ {
+  "name": "deslocamento",
+  "label": "Deslocamento",
+  "category": "roteiro"
+ },
+ {
+  "name": "dica",
+  "label": "Dica",
+  "category": "roteiro"
+ },
+ {
+  "name": "doceria",
+  "label": "Doceria",
+  "category": "roteiro"
+ },
+ {
+  "name": "domo",
+  "label": "Domo",
+  "category": "roteiro"
+ },
+ {
+  "name": "esgrima",
+  "label": "Esgrima",
+  "category": "roteiro"
+ },
+ {
+  "name": "esportes-nauticos",
+  "label": "Esportes Náuticos",
+  "category": "roteiro"
+ },
+ {
+  "name": "esqui",
+  "label": "Esqui",
+  "category": "roteiro"
+ },
+ {
+  "name": "estacionamento-2",
+  "label": "Estacionamento 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "estacionamento",
+  "label": "Estacionamento",
+  "category": "roteiro"
+ },
+ {
+  "name": "estadio-de-futebol",
+  "label": "Estádio de Futebol",
+  "category": "roteiro"
+ },
+ {
+  "name": "eu-amo",
+  "label": "Eu Amo",
+  "category": "roteiro"
+ },
+ {
+  "name": "farol",
+  "label": "Farol",
+  "category": "roteiro"
+ },
+ {
+  "name": "fazenda",
+  "label": "Fazenda",
+  "category": "roteiro"
+ },
+ {
+  "name": "ferry-boat",
+  "label": "Ferry Boat",
+  "category": "roteiro"
+ },
+ {
+  "name": "formatura",
+  "label": "Formatura",
+  "category": "roteiro"
+ },
+ {
+  "name": "free",
+  "label": "Free",
+  "category": "roteiro"
+ },
+ {
+  "name": "futebol-americano",
+  "label": "Futebol Americano",
+  "category": "roteiro"
+ },
+ {
+  "name": "futebol",
+  "label": "Futebol",
+  "category": "roteiro"
+ },
+ {
+  "name": "gelateria-2",
+  "label": "Gelateria 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "gelateria",
+  "label": "Gelateria",
+  "category": "roteiro"
+ },
+ {
+  "name": "golfe",
+  "label": "Golfe",
+  "category": "roteiro"
+ },
+ {
+  "name": "hamburgueria",
+  "label": "Hamburgueria",
+  "category": "roteiro"
+ },
+ {
+  "name": "helicoptero",
+  "label": "Helicoptero",
+  "category": "roteiro"
+ },
+ {
+  "name": "hipismo",
+  "label": "Hipismo",
+  "category": "roteiro"
+ },
+ {
+  "name": "hospital",
+  "label": "Hospital",
+  "category": "roteiro"
+ },
+ {
+  "name": "hot-dog",
+  "label": "Hot Dog",
+  "category": "roteiro"
+ },
+ {
+  "name": "hotel-luxo",
+  "label": "Hotel Luxo",
+  "category": "roteiro"
+ },
+ {
+  "name": "hotel-montanha",
+  "label": "Hotel Montanha",
+  "category": "roteiro"
+ },
+ {
+  "name": "hotel-rural",
+  "label": "Hotel Rural",
+  "category": "roteiro"
+ },
+ {
+  "name": "hotel",
+  "label": "Hotel",
+  "category": "roteiro"
+ },
+ {
+  "name": "iglu",
+  "label": "Iglu",
+  "category": "roteiro"
+ },
+ {
+  "name": "igreja",
+  "label": "Igreja",
+  "category": "roteiro"
+ },
+ {
+  "name": "ilha",
+  "label": "Ilha",
+  "category": "roteiro"
+ },
+ {
+  "name": "industria",
+  "label": "Indústria",
+  "category": "roteiro"
+ },
+ {
+  "name": "ingresso",
+  "label": "Ingresso",
+  "category": "roteiro"
+ },
+ {
+  "name": "jardim",
+  "label": "Jardim",
+  "category": "roteiro"
+ },
+ {
+  "name": "joalheria",
+  "label": "Joalheria",
+  "category": "roteiro"
+ },
+ {
+  "name": "kaaba",
+  "label": "Kaaba",
+  "category": "roteiro"
+ },
+ {
+  "name": "lambreta",
+  "label": "Lambreta",
+  "category": "roteiro"
+ },
+ {
+  "name": "livraria",
+  "label": "Livraria",
+  "category": "roteiro"
+ },
+ {
+  "name": "loja",
+  "label": "Loja",
+  "category": "roteiro"
+ },
+ {
+  "name": "lua-de-mel",
+  "label": "Lua de Mel",
+  "category": "roteiro"
+ },
+ {
+  "name": "mala-de-bordo",
+  "label": "Mala de Bordo",
+  "category": "roteiro"
+ },
+ {
+  "name": "mala-de-mao",
+  "label": "Mala de Mão",
+  "category": "roteiro"
+ },
+ {
+  "name": "maps",
+  "label": "Maps",
+  "category": "roteiro"
+ },
+ {
+  "name": "medieval",
+  "label": "Medieval",
+  "category": "roteiro"
+ },
+ {
+  "name": "mercado",
+  "label": "Mercado",
+  "category": "roteiro"
+ },
+ {
+  "name": "mergulho",
+  "label": "Mergulho",
+  "category": "roteiro"
+ },
+ {
+  "name": "mesquita",
+  "label": "Mesquita",
+  "category": "roteiro"
+ },
+ {
+  "name": "metro",
+  "label": "Metro",
+  "category": "roteiro"
+ },
+ {
+  "name": "mirante",
+  "label": "Mirante",
+  "category": "roteiro"
+ },
+ {
+  "name": "moinho",
+  "label": "Moinho",
+  "category": "roteiro"
+ },
+ {
+  "name": "montanha",
+  "label": "Montanha",
+  "category": "roteiro"
+ },
+ {
+  "name": "monumento-oriental",
+  "label": "Monumento Oriental",
+  "category": "roteiro"
+ },
+ {
+  "name": "monumento",
+  "label": "Monumento",
+  "category": "roteiro"
+ },
+ {
+  "name": "moto",
+  "label": "Moto",
+  "category": "roteiro"
+ },
+ {
+  "name": "motocicleta",
+  "label": "Motocicleta",
+  "category": "roteiro"
+ },
+ {
+  "name": "museu-espacial",
+  "label": "Museu Espacial",
+  "category": "roteiro"
+ },
+ {
+  "name": "museu-de-arte",
+  "label": "Museu de Arte",
+  "category": "roteiro"
+ },
+ {
+  "name": "museu-de-ciencias",
+  "label": "Museu de Ciências",
+  "category": "roteiro"
+ },
+ {
+  "name": "museu-de-historia",
+  "label": "Museu de História",
+  "category": "roteiro"
+ },
+ {
+  "name": "obelisco",
+  "label": "Obelisco",
+  "category": "roteiro"
+ },
+ {
+  "name": "observatorio",
+  "label": "Observatório",
+  "category": "roteiro"
+ },
+ {
+  "name": "oceanario",
+  "label": "Oceanário",
+  "category": "roteiro"
+ },
+ {
+  "name": "onibus-municipal",
+  "label": "Onibus Municipal",
+  "category": "roteiro"
+ },
+ {
+  "name": "onibus-transfer",
+  "label": "Onibus Transfer",
+  "category": "roteiro"
+ },
+ {
+  "name": "onibus-de-viagem",
+  "label": "Onibus de Viagem",
+  "category": "roteiro"
+ },
+ {
+  "name": "padaria",
+  "label": "Padaria",
+  "category": "roteiro"
+ },
+ {
+  "name": "parque-de-diversao",
+  "label": "Parque de Diversão",
+  "category": "roteiro"
+ },
+ {
+  "name": "parque",
+  "label": "Parque",
+  "category": "roteiro"
+ },
+ {
+  "name": "parquinho",
+  "label": "Parquinho",
+  "category": "roteiro"
+ },
+ {
+  "name": "passeio-de-barco",
+  "label": "Passeio de Barco",
+  "category": "roteiro"
+ },
+ {
+  "name": "patinacao-no-gelo",
+  "label": "Patinação no Gelo",
+  "category": "roteiro"
+ },
+ {
+  "name": "patinacao",
+  "label": "Patinação",
+  "category": "roteiro"
+ },
+ {
+  "name": "patinete",
+  "label": "Patinete",
+  "category": "roteiro"
+ },
+ {
+  "name": "patisserie",
+  "label": "Patisserie",
+  "category": "roteiro"
+ },
+ {
+  "name": "pin",
+  "label": "Pin",
+  "category": "roteiro"
+ },
+ {
+  "name": "piscina-natural",
+  "label": "Piscina Natural",
+  "category": "roteiro"
+ },
+ {
+  "name": "piscina",
+  "label": "Piscina",
+  "category": "roteiro"
+ },
+ {
+  "name": "pizza",
+  "label": "Pizza",
+  "category": "roteiro"
+ },
+ {
+  "name": "ponte",
+  "label": "Ponte",
+  "category": "roteiro"
+ },
+ {
+  "name": "ponto-eu-amo",
+  "label": "Ponto Eu Amo",
+  "category": "roteiro"
+ },
+ {
+  "name": "ponto",
+  "label": "Ponto",
+  "category": "roteiro"
+ },
+ {
+  "name": "porto",
+  "label": "Porto",
+  "category": "roteiro"
+ },
+ {
+  "name": "posto-combustivel",
+  "label": "Posto Combustível",
+  "category": "roteiro"
+ },
+ {
+  "name": "praia",
+  "label": "Praia",
+  "category": "roteiro"
+ },
+ {
+  "name": "praca-2",
+  "label": "Praça 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "praca",
+  "label": "Praça",
+  "category": "roteiro"
+ },
+ {
+  "name": "queijaria",
+  "label": "Queijaria",
+  "category": "roteiro"
+ },
+ {
+  "name": "quiosque",
+  "label": "Quiosque",
+  "category": "roteiro"
+ },
+ {
+  "name": "refeicao-2",
+  "label": "Refeição 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "refeicao-de-luxo",
+  "label": "Refeição de Luxo",
+  "category": "roteiro"
+ },
+ {
+  "name": "refeicao",
+  "label": "Refeição",
+  "category": "roteiro"
+ },
+ {
+  "name": "reuniao-congregacional",
+  "label": "Reunião Congregacional",
+  "category": "roteiro"
+ },
+ {
+  "name": "reuniao",
+  "label": "Reunião",
+  "category": "roteiro"
+ },
+ {
+  "name": "roadtrip",
+  "label": "Roadtrip",
+  "category": "roteiro"
+ },
+ {
+  "name": "roteiro",
+  "label": "Roteiro",
+  "category": "roteiro"
+ },
+ {
+  "name": "spa",
+  "label": "SPA",
+  "category": "roteiro"
+ },
+ {
+  "name": "scooter-alugada",
+  "label": "Scooter Alugada",
+  "category": "roteiro"
+ },
+ {
+  "name": "seta-rota",
+  "label": "Seta Rota",
+  "category": "roteiro"
+ },
+ {
+  "name": "shopping-center",
+  "label": "Shopping Center",
+  "category": "roteiro"
+ },
+ {
+  "name": "solo",
+  "label": "Solo",
+  "category": "roteiro"
+ },
+ {
+  "name": "steack",
+  "label": "Steack",
+  "category": "roteiro"
+ },
+ {
+  "name": "submarino",
+  "label": "Submarino",
+  "category": "roteiro"
+ },
+ {
+  "name": "taxi-uber",
+  "label": "Taxi Uber",
+  "category": "roteiro"
+ },
+ {
+  "name": "teatro",
+  "label": "Teatro",
+  "category": "roteiro"
+ },
+ {
+  "name": "teleferico",
+  "label": "Teleférico",
+  "category": "roteiro"
+ },
+ {
+  "name": "templo-2",
+  "label": "Templo 2",
+  "category": "roteiro"
+ },
+ {
+  "name": "templo",
+  "label": "Templo",
+  "category": "roteiro"
+ },
+ {
+  "name": "tempo",
+  "label": "Tempo",
+  "category": "roteiro"
+ },
+ {
+  "name": "torre-eiffel",
+  "label": "Torre Eiffel",
+  "category": "roteiro"
+ },
+ {
+  "name": "torre-pisa",
+  "label": "Torre Pisa",
+  "category": "roteiro"
+ },
+ {
+  "name": "torre",
+  "label": "Torre",
+  "category": "roteiro"
+ },
+ {
+  "name": "tortas",
+  "label": "Tortas",
+  "category": "roteiro"
+ },
+ {
+  "name": "tram",
+  "label": "Tram",
+  "category": "roteiro"
+ },
+ {
+  "name": "trator",
+  "label": "Trator",
+  "category": "roteiro"
+ },
+ {
+  "name": "trem-alta-velocidade",
+  "label": "Trem Alta Velocidade",
+  "category": "roteiro"
+ },
+ {
+  "name": "trem",
+  "label": "Trem",
+  "category": "roteiro"
+ },
+ {
+  "name": "uber-taxi",
+  "label": "Uber Taxi",
+  "category": "roteiro"
+ },
+ {
+  "name": "viagem-rodoviaria",
+  "label": "Viagem Rodoviária",
+  "category": "roteiro"
+ },
+ {
+  "name": "vinicola",
+  "label": "Vinícola",
+  "category": "roteiro"
+ },
+ {
+  "name": "volei",
+  "label": "Volei",
+  "category": "roteiro"
+ },
+ {
+  "name": "video",
+  "label": "Vídeo",
+  "category": "roteiro"
+ },
+ {
+  "name": "walkingtour",
+  "label": "Walkingtour",
+  "category": "roteiro"
+ },
+ {
+  "name": "youtube",
+  "label": "Youtube",
+  "category": "roteiro"
+ },
+ {
+  "name": "auditoria",
+  "label": "Auditoria",
+  "category": "corporativo"
+ },
+ {
+  "name": "calendar",
+  "label": "Calendar",
+  "category": "corporativo"
+ },
+ {
+  "name": "curadoria",
+  "label": "Curadoria",
+  "category": "corporativo"
+ },
+ {
+  "name": "e-mail",
+  "label": "E-Mail",
+  "category": "corporativo"
+ },
+ {
+  "name": "globe-1",
+  "label": "Globe 1",
+  "category": "corporativo"
+ },
+ {
+  "name": "globe-1n",
+  "label": "Globe 1N",
+  "category": "corporativo"
+ },
+ {
+  "name": "globe",
+  "label": "Globe",
+  "category": "corporativo"
+ },
+ {
+  "name": "ingresso-corporativo",
+  "label": "Ingresso",
+  "category": "corporativo"
+ },
+ {
+  "name": "lista",
+  "label": "Lista",
+  "category": "corporativo"
+ },
+ {
+  "name": "roteirizacao",
+  "label": "Roteirização",
+  "category": "corporativo"
+ },
+ {
+  "name": "seguro",
+  "label": "Seguro",
+  "category": "corporativo"
+ },
+ {
+  "name": "suporte",
+  "label": "Suporte",
+  "category": "corporativo"
+ }
+]

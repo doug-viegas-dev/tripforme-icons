@@ -1,0 +1,43 @@
+{
+  "name": "@tripforme/icons",
+  "version": "1.0.0",
+  "description": "Biblioteca base de ícones da TripForMe (SVG, 24x24, currentColor, duotone)",
+  "type": "module",
+  "files": [
+    "svg",
+    "dist",
+    "manifest.json"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./svg/*": "./svg/*",
+    "./manifest.json": "./manifest.json"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "convert": "python -I scripts/convert.py \"<pasta-dos-PNGs>\" svg",
+    "prepare": "node scripts/build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/tripforme-icons.git"
+  },
+  "private": true
+}

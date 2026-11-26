@@ -1,0 +1,1802 @@
+{
+ "clima/Chuvoso": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.1,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "clima/Ensolarado": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.1,
+   21.1
+  ],
+  "has_sec": true
+ },
+ "clima/Furac\u00e3o": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   14.7,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "clima/Geada": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.2,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "clima/Neve": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.8,
+   21.2
+  ],
+  "has_sec": true
+ },
+ "clima/Nublado": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.2,
+   21.2
+  ],
+  "has_sec": true
+ },
+ "clima/Nuvens COM Sol": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.2,
+   21.2
+  ],
+  "has_sec": true
+ },
+ "clima/Tempestade": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.2,
+   20.5
+  ],
+  "has_sec": true
+ },
+ "clima/Ventania": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.1,
+   19.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/1": {
+  "stroke_px": 69.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.8,
+   19.8
+  ],
+  "has_sec": true
+ },
+ "roteiro/Academia": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   18.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Acampamento": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.3,
+   20.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Aeroporto": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.0,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Antiquario": {
+  "stroke_px": 49.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.1,
+   16.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Apartamento": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Aqu\u00e1rio": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.9,
+   17.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Arco": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   16.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Avi\u00e3o Desembarque 2": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.7,
+   16.8
+  ],
+  "has_sec": true
+ },
+ "roteiro/Avi\u00e3o Embarque 2": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   16.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Avi\u00e3o": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.7,
+   19.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Bal\u00e3o": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   17.2,
+   21.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Banco": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.8,
+   20.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Banheiro": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.3,
+   20.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Bar Drink": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.8,
+   20.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Barco 2": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   19.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Barco": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.7,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Baseball": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   20.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Basquete": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.5,
+   20.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Beisebal": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Biblioteca": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.9,
+   17.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Bike": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.7,
+   16.8
+  ],
+  "has_sec": true
+ },
+ "roteiro/Boliche": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.5,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Borboletario": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.2,
+   19.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Boulangerie": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.6,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Cabana": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Cafeteria": {
+  "stroke_px": 69.0,
+  "clamp": 1.0,
+  "bbox": [
+   17.9,
+   17.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Caique": {
+  "stroke_px": 53.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.0,
+   21.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Car 2": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   16.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Car 3": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   18.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Car": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   17.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Carro de Golfe": {
+  "stroke_px": 53.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   18.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Casa 2": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.0,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Casa Rural": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   17.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Casa Urbana": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Casa de Ch\u00e1": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.5,
+   19.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Casa": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.7,
+   17.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Casal": {
+  "stroke_px": 35.0,
+  "clamp": 0.61,
+  "bbox": [
+   14.8,
+   22.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/CasalS": {
+  "stroke_px": 35.0,
+  "clamp": 0.61,
+  "bbox": [
+   14.8,
+   22.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Castelo": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.1,
+   18.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Caverna": {
+  "stroke_px": 37.0,
+  "clamp": 0.605,
+  "bbox": [
+   22.0,
+   13.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Check-In": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.3,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Check-Out": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.3,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Chocolateria": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Cidade M\u00e9dia": {
+  "stroke_px": 61.0,
+  "clamp": 0.958,
+  "bbox": [
+   22.0,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Cidade": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.5,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Cinema": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.3,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Circo 2": {
+  "stroke_px": 49.0,
+  "clamp": 0.819,
+  "bbox": [
+   22.0,
+   21.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Circo": {
+  "stroke_px": 47.0,
+  "clamp": 0.787,
+  "bbox": [
+   22.0,
+   21.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Coliseu": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.0,
+   18.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Comida Oriental": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.6,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Compras": {
+  "stroke_px": 51.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.0,
+   17.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Crepe": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   15.4,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/C\u00e2mbio": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.1,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Deserto": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   17.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Deslocamento": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.2,
+   21.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Dica": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.1,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Doceria": {
+  "stroke_px": 69.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   18.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Domo": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.1,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Esgrima": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.1,
+   19.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Esportes N\u00e1uticos": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   20.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Esqui": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.7,
+   18.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Estacionamento 2": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.3,
+   19.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Estacionamento": {
+  "stroke_px": 97.0,
+  "clamp": 1.0,
+  "bbox": [
+   13.2,
+   13.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Est\u00e1dio de Futebol": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   16.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Eu Amo": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.0,
+   18.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Farol": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.3,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Fazenda": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Ferry Boat": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Formatura": {
+  "stroke_px": 53.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.8,
+   18.8
+  ],
+  "has_sec": true
+ },
+ "roteiro/Free": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.0,
+   21.0
+  ],
+  "has_sec": false
+ },
+ "roteiro/Futebol Americano": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.7,
+   19.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Futebol": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.6,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Gelateria 2": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.7,
+   20.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Gelateria": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   15.3,
+   21.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Golfe": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.1,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Hamburgueria": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.0,
+   16.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Helicoptero": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   16.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Hipismo": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.2,
+   20.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Hospital": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.4,
+   20.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Hot Dog": {
+  "stroke_px": 51.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.1,
+   19.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Hotel Luxo": {
+  "stroke_px": 69.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.2,
+   20.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Hotel Montanha": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.0,
+   19.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Hotel Rural": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Hotel": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Iglu": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Igreja": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.6,
+   20.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Ilha": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.6,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Ind\u00fastria": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   18.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Ingresso": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   17.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Jardim": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   13.2,
+   21.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Joalheria": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   18.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Kaaba": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.8,
+   19.8
+  ],
+  "has_sec": true
+ },
+ "roteiro/Lambreta": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   16.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Livraria": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.0,
+   20.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Lua de Mel": {
+  "stroke_px": 37.0,
+  "clamp": 0.672,
+  "bbox": [
+   20.2,
+   22.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Mala de Bordo": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   12.9,
+   20.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Mala de M\u00e3o": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.5,
+   18.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Maps": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.3,
+   19.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Medieval": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.6,
+   20.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Mercado": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.1,
+   19.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Mergulho": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.0,
+   16.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Mesquita": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.2,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Metro": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.6,
+   18.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Mirante": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.0,
+   17.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Moinho": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.6,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Montanha": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   16.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Monumento Oriental": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.1,
+   18.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Monumento": {
+  "stroke_px": 67.0,
+  "clamp": 0.98,
+  "bbox": [
+   22.0,
+   20.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Moto": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.1,
+   15.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Motocicleta": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.8,
+   16.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Museu Espacial": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.4,
+   19.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Museu de Arte": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Museu de Ci\u00eancias": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.3,
+   19.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Museu de Hist\u00f3ria": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.1,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Obelisco": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.5,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Observat\u00f3rio": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.0,
+   20.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Ocean\u00e1rio": {
+  "stroke_px": 55.0,
+  "clamp": 0.987,
+  "bbox": [
+   22.0,
+   16.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Onibus Municipal": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.0,
+   20.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Onibus Transfer": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   20.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Onibus de Viagem": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.1,
+   21.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Padaria": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.8,
+   20.8
+  ],
+  "has_sec": true
+ },
+ "roteiro/Parque de Divers\u00e3o": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.4,
+   20.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Parque": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.5,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Parquinho": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.1,
+   14.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Passeio de Barco": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   21.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Patina\u00e7\u00e3o no Gelo": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.8,
+   18.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Patina\u00e7\u00e3o": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   18.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Patinete": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.5,
+   16.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Patisserie": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.7,
+   20.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Pin": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   14.8,
+   16.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Piscina Natural": {
+  "stroke_px": 97.0,
+  "clamp": 1.0,
+  "bbox": [
+   14.5,
+   7.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Piscina": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   18.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Pizza": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.7,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Ponte": {
+  "stroke_px": 65.0,
+  "clamp": 0.932,
+  "bbox": [
+   22.0,
+   13.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Ponto Eu Amo": {
+  "stroke_px": 73.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.5,
+   18.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Ponto": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   14.3,
+   20.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Porto": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.2,
+   18.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Posto Combust\u00edvel": {
+  "stroke_px": 53.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.1,
+   19.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Praia": {
+  "stroke_px": 71.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.8,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Pra\u00e7a 2": {
+  "stroke_px": 43.0,
+  "clamp": 0.616,
+  "bbox": [
+   22.0,
+   19.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Pra\u00e7a": {
+  "stroke_px": 99.0,
+  "clamp": 1.0,
+  "bbox": [
+   13.7,
+   7.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Queijaria": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   18.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Quiosque": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.1,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Refei\u00e7\u00e3o 2": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.1,
+   18.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Refei\u00e7\u00e3o de Luxo": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   18.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Refei\u00e7\u00e3o": {
+  "stroke_px": 39.0,
+  "clamp": 0.953,
+  "bbox": [
+   20.6,
+   22.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Reuni\u00e3o Congregacional": {
+  "stroke_px": 51.0,
+  "clamp": 0.817,
+  "bbox": [
+   13.4,
+   22.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Reuni\u00e3o": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.6,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Roadtrip": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Roteiro": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.0,
+   18.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/SPA": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.5,
+   18.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Scooter Alugada": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   12.7,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Seta Rota": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.6,
+   19.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Shopping Center": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.2,
+   18.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Solo": {
+  "stroke_px": 35.0,
+  "clamp": 0.722,
+  "bbox": [
+   17.1,
+   22.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Steack": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   16.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Submarino": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.5,
+   15.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Taxi Uber": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Teatro": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.2,
+   20.2
+  ],
+  "has_sec": true
+ },
+ "roteiro/Telef\u00e9rico": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   14.7,
+   18.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Templo 2": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.4,
+   19.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Templo": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.1,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Tempo": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.4,
+   18.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Torre Eiffel": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   20.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Torre Pisa": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.6,
+   18.7
+  ],
+  "has_sec": true
+ },
+ "roteiro/Torre": {
+  "stroke_px": 67.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.4,
+   20.3
+  ],
+  "has_sec": true
+ },
+ "roteiro/Tortas": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.4,
+   20.4
+  ],
+  "has_sec": true
+ },
+ "roteiro/Tram": {
+  "stroke_px": 69.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.5,
+   20.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Trator": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.5,
+   18.6
+  ],
+  "has_sec": true
+ },
+ "roteiro/Trem Alta Velocidade": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.5,
+   20.5
+  ],
+  "has_sec": true
+ },
+ "roteiro/Trem": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.2,
+   19.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Uber Taxi": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.1,
+   20.1
+  ],
+  "has_sec": true
+ },
+ "roteiro/Viagem Rodovi\u00e1ria": {
+  "stroke_px": 63.0,
+  "clamp": 1.0,
+  "bbox": [
+   16.1,
+   17.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Vin\u00edcola": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.8,
+   20.8
+  ],
+  "has_sec": true
+ },
+ "roteiro/Volei": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.8,
+   20.8
+  ],
+  "has_sec": true
+ },
+ "roteiro/V\u00eddeo": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.0,
+   19.0
+  ],
+  "has_sec": true
+ },
+ "roteiro/Walkingtour": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   13.1,
+   18.9
+  ],
+  "has_sec": true
+ },
+ "roteiro/Youtube": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   17.2
+  ],
+  "has_sec": true
+ },
+ "corporativo/Auditoria": {
+  "stroke_px": 59.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.2,
+   20.0
+  ],
+  "has_sec": true
+ },
+ "corporativo/Calendar": {
+  "stroke_px": 69.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.8,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "corporativo/Curadoria": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.0,
+   19.0
+  ],
+  "has_sec": true
+ },
+ "corporativo/E-Mail": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.5,
+   19.6
+  ],
+  "has_sec": true
+ },
+ "corporativo/Globe 1": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.6,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "corporativo/Globe 1N": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.6,
+   20.6
+  ],
+  "has_sec": true
+ },
+ "corporativo/Globe": {
+  "stroke_px": 69.0,
+  "clamp": 1.0,
+  "bbox": [
+   17.8,
+   20.7
+  ],
+  "has_sec": true
+ },
+ "corporativo/Ingresso": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   21.2,
+   21.2
+  ],
+  "has_sec": true
+ },
+ "corporativo/Lista": {
+  "stroke_px": 65.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.1,
+   19.2
+  ],
+  "has_sec": true
+ },
+ "corporativo/Roteiriza\u00e7\u00e3o": {
+  "stroke_px": 55.0,
+  "clamp": 1.0,
+  "bbox": [
+   19.9,
+   19.8
+  ],
+  "has_sec": true
+ },
+ "corporativo/Seguro": {
+  "stroke_px": 57.0,
+  "clamp": 1.0,
+  "bbox": [
+   18.8,
+   20.7
+  ],
+  "has_sec": true
+ },
+ "corporativo/Suporte": {
+  "stroke_px": 61.0,
+  "clamp": 1.0,
+  "bbox": [
+   20.3,
+   20.3
+  ],
+  "has_sec": true
+ }
+}
