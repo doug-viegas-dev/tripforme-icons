@@ -23,7 +23,7 @@ import { Icon } from "@tripforme/icons/react";
 **Bruto:** `import { icons } from "@tripforme/icons"` → `icons["aviao"].body` (conteúdo do `<svg viewBox="0 0 24 24">`).
 
 ## Instalar em um projeto
-`npm i github:OWNER/tripforme-icons` (o `dist/` é gerado no install via `prepare`). Para atualizar: `npm update @tripforme/icons`.
+`npm i github:doug-viegas-dev/tripforme-icons` (o `dist/` é gerado no install via `prepare`). Para atualizar: `npm update @tripforme/icons`.
 
 ## Como os SVGs foram gerados
 `scripts/convert.py` vetoriza os PNGs (OpenCV): separa camada navy/cinza, contorna, ajusta Béziers e normaliza a escala para traço de 1.5 unidades. 3 ícones já eram SVG (SVG Repo, traço) e só foram recoloridos para `currentColor`. Para atualizar: `python -I scripts/convert.py "<pasta dos PNGs>" svg` e `npm run build`.
