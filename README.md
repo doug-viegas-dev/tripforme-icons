@@ -1,6 +1,6 @@
 ﻿# @tripforme/icons
 
-Biblioteca base de ícones da TripForMe: 203 SVGs 24×24, duotone, `currentColor`.
+Biblioteca base de ícones da TripForMe: 204 SVGs 24×24, duotone, `currentColor`.
 
 - `svg/clima`, `svg/roteiro`, `svg/corporativo` — arquivos SVG individuais
 - `manifest.json` — lista (nome, rótulo original, categoria)

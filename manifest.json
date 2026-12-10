@@ -1013,5 +1013,10 @@
   "name": "suporte",
   "label": "Suporte",
   "category": "corporativo"
+ },
+ {
+  "name": "passaporte",
+  "label": "Passaporte",
+  "category": "corporativo"
  }
 ]

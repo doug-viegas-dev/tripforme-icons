@@ -143,6 +143,7 @@ export type IconName =
   | "parque"
   | "parque-de-diversao"
   | "parquinho"
+  | "passaporte"
   | "passeio-de-barco"
   | "patinacao"
   | "patinacao-no-gelo"
