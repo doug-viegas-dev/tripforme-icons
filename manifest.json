@@ -1025,6 +1025,11 @@
   "category": "roteiro"
  },
  {
+  "name": "relogio",
+  "label": "Relógio",
+  "category": "roteiro"
+ },
+ {
   "name": "esforco-fisico",
   "label": "Esforço físico",
   "category": "roteiro"

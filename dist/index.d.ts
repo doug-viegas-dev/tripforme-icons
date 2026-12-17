@@ -171,6 +171,7 @@ export type IconName =
   | "refeicao"
   | "refeicao-2"
   | "refeicao-de-luxo"
+  | "relogio"
   | "reuniao"
   | "reuniao-congregacional"
   | "roadtrip"
