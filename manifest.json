@@ -1018,5 +1018,30 @@
   "name": "passaporte",
   "label": "Passaporte",
   "category": "corporativo"
+ },
+ {
+  "name": "melhor-momento",
+  "label": "Melhor momento",
+  "category": "roteiro"
+ },
+ {
+  "name": "esforco-fisico",
+  "label": "Esforço físico",
+  "category": "roteiro"
+ },
+ {
+  "name": "camera",
+  "label": "Câmera",
+  "category": "roteiro"
+ },
+ {
+  "name": "marcador",
+  "label": "Marcador",
+  "category": "corporativo"
+ },
+ {
+  "name": "calendario-mais",
+  "label": "Calendário com mais",
+  "category": "corporativo"
  }
 ]
