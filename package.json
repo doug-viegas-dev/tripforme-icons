@@ -32,6 +32,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
     "convert": "python -I scripts/convert.py \"<pasta-dos-PNGs>\" svg",
     "prepare": "node scripts/build.mjs"
   },

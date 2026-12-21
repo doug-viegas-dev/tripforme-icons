@@ -1,11 +1,11 @@
 ﻿# @tripforme/icons
 
-Biblioteca base de ícones da TripForMe: 209 SVGs 24×24, duotone, `currentColor`.
+Biblioteca base de ícones da TripForMe: 229 SVGs 24×24, duotone, `currentColor`.
 
-- `svg/clima`, `svg/roteiro`, `svg/corporativo` — arquivos SVG individuais
+- `svg/clima`, `svg/roteiro`, `svg/corporativo`, `svg/senses` — arquivos SVG individuais
 - `manifest.json` — lista (nome, rótulo original, categoria)
 - `dist/` — gerado por `npm run build` (mapa `icons`, tipos `IconName`, componente React)
-- `preview.html` — catálogo visual (abrir via servidor local)
+- `preview.html` — catálogo visual, gerado por `npm run preview` (abrir via servidor local)
 
 ## Cores
 Camada principal = `currentColor`; camada secundária = `currentColor` com `opacity=".5"`.

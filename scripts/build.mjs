@@ -22,7 +22,7 @@ writeFileSync(join(root, "dist/icons.js"),
 writeFileSync(join(root, "dist/index.js"), `export * from "./icons.js";\n`);
 writeFileSync(join(root, "dist/index.d.ts"),
   `export type IconName =\n${names.map(n => `  | "${n}"`).join("\n")};\n` +
-  `export const icons: Record<IconName, { category: "clima" | "roteiro" | "corporativo"; body: string }>;\n` +
+  `export const icons: Record<IconName, { category: "clima" | "roteiro" | "corporativo" | "senses"; body: string }>;\n` +
   `export const viewBox: string;\nexport function getIcon(name: IconName): { category: string; body: string };\n`);
 writeFileSync(join(root, "dist/react.js"),
   `import { createElement } from "react";\nimport { icons } from "./icons.js";\n` +

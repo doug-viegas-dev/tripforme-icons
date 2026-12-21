@@ -1048,5 +1048,100 @@
   "name": "calendario-mais",
   "label": "Calendário com mais",
   "category": "corporativo"
+ },
+ {
+  "name": "marcador-cheio",
+  "label": "Marcador cheio",
+  "category": "senses"
+ },
+ {
+  "name": "coracao-cheio",
+  "label": "Coração cheio",
+  "category": "senses"
+ },
+ {
+  "name": "check",
+  "label": "Check",
+  "category": "senses"
+ },
+ {
+  "name": "check-circulo",
+  "label": "Check em círculo",
+  "category": "senses"
+ },
+ {
+  "name": "x",
+  "label": "X",
+  "category": "senses"
+ },
+ {
+  "name": "x-circulo",
+  "label": "X em círculo",
+  "category": "senses"
+ },
+ {
+  "name": "seta-direita",
+  "label": "Seta para a direita",
+  "category": "senses"
+ },
+ {
+  "name": "seta-cima",
+  "label": "Seta para cima",
+  "category": "senses"
+ },
+ {
+  "name": "seta-baixo",
+  "label": "Seta para baixo",
+  "category": "senses"
+ },
+ {
+  "name": "chevron-direita",
+  "label": "Chevron direita",
+  "category": "senses"
+ },
+ {
+  "name": "chevron-esquerda",
+  "label": "Chevron esquerda",
+  "category": "senses"
+ },
+ {
+  "name": "chevron-cima",
+  "label": "Chevron cima",
+  "category": "senses"
+ },
+ {
+  "name": "chevron-baixo",
+  "label": "Chevron baixo",
+  "category": "senses"
+ },
+ {
+  "name": "mais",
+  "label": "Mais",
+  "category": "senses"
+ },
+ {
+  "name": "lixeira",
+  "label": "Lixeira",
+  "category": "senses"
+ },
+ {
+  "name": "alerta",
+  "label": "Alerta",
+  "category": "senses"
+ },
+ {
+  "name": "folha",
+  "label": "Folha",
+  "category": "senses"
+ },
+ {
+  "name": "balao-de-fala",
+  "label": "Balão de fala",
+  "category": "senses"
+ },
+ {
+  "name": "mao-com-moeda",
+  "label": "Mão com moeda",
+  "category": "senses"
  }
 ]
