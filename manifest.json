@@ -1143,5 +1143,25 @@
   "name": "mao-com-moeda",
   "label": "Mão com moeda",
   "category": "senses"
+ },
+ {
+  "name": "etiqueta",
+  "label": "Etiqueta",
+  "category": "corporativo"
+ },
+ {
+  "name": "estrela",
+  "label": "Estrela",
+  "category": "corporativo"
+ },
+ {
+  "name": "diamante",
+  "label": "Diamante",
+  "category": "corporativo"
+ },
+ {
+  "name": "presente",
+  "label": "Presente",
+  "category": "corporativo"
  }
 ]
